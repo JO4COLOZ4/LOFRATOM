@@ -1,0 +1,42 @@
+[
+    {
+        "nombre": "reme",
+        "precio": "10",
+        "stock": "1",
+        "marca": "Nike",
+        "talle": "M",
+        "imagen": "C:/Users/PC-1/Downloads/descarga.jpg"
+    },
+    {
+        "nombre": "Lozantalon",
+        "precio": "150000",
+        "stock": "-300",
+        "marca": "Lofratom",
+        "talle": "42",
+        "imagen": "C:/Users/PC-1/Desktop/descarga.jpg"
+    },
+    {
+        "nombre": "Lozantalon",
+        "precio": "150000",
+        "stock": "-500",
+        "marca": "Lofratom",
+        "talle": "44",
+        "imagen": "C:/Users/PC-1/Desktop/descarga.jpg"
+    },
+    {
+        "nombre": "Lozantalon",
+        "precio": "150000",
+        "stock": "-650",
+        "marca": "Lofratom",
+        "talle": "40",
+        "imagen": "C:/Users/PC-1/Desktop/descarga.jpg"
+    },
+    {
+        "nombre": "Lozantalon",
+        "precio": "150000",
+        "stock": "-650",
+        "marca": "Lofratom",
+        "talle": "38",
+        "imagen": "C:/Users/PC-1/Desktop/descarga.jpg"
+    }
+]

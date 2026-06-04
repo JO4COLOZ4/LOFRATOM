@@ -1,0 +1,26 @@
+[
+    {
+        "cliente": "Francisco Olivares",
+        "producto": "Remera",
+        "cantidad": 1,
+        "total": 80000
+    },
+    {
+        "cliente": "Tomas Heredia",
+        "producto": "reme",
+        "cantidad": 1,
+        "total": 10
+    },
+    {
+        "cliente": "Chino",
+        "producto": "Lozantalon",
+        "cantidad": 50,
+        "total": 7500000
+    },
+    {
+        "cliente": "Tomas Heredia",
+        "producto": "Lozantalon",
+        "cantidad": 750,
+        "total": 112500000
+    }
+]
